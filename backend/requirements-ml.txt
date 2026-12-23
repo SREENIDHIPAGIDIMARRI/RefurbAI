@@ -1,0 +1,6 @@
+# Live inference. Google Colab already has all of these.
+# Locally, TensorFlow needs Python 3.10-3.12 (not 3.14).
+tensorflow>=2.16,<2.21
+# Reads the original .pkl artifacts from Drive; keep it close to Colab's version.
+scikit-learn
+joblib

@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/components/xaiviewer.tsx","./src/components/panels.tsx","./src/components/ui.tsx","./src/pages/architecture.tsx","./src/pages/dashboard.tsx","./src/pages/history.tsx","./src/pages/inspectiondetail.tsx","./src/pages/modelcard.tsx","./src/pages/newinspection.tsx","./src/pages/settings.tsx"],"version":"5.9.3"}
